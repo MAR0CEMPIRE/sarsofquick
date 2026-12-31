@@ -48,7 +48,7 @@
 <section class="hero">
   <div class="container">
     <span class="status-pill" id="statusPill"><span class="status-dot"></span><span id="statusText">Comprobando horario…</span></span>
-    <h1>SABORES<br>ATREVIDOS,<br><span>SERVICIO&nbsp;RÁPIDO</span></h1>
+    <h1>SABORES<br>ATREVIDOS,<br><span>SERVICIO RÁPIDO</span></h1>
     <p class="lead">Bocadillos, wraps y hamburguesas con receta propia, hechos al momento. Comida rápida con una vuelta gourmet, en pleno Logroño.</p>
     <div class="hero-ctas">
       <a class="btn btn-primary" href="#menu">Ver la carta</a>
@@ -73,12 +73,13 @@
 
 <div class="schedule-bar">
   <div class="container">
-    <div class="schedule-item"><b>Mar · Mié · Jue</b>&nbsp;13:00–16:30 y 20:00–23:00</div>
-    <div class="schedule-item"><b>Vie · Sáb · Dom</b>&nbsp;13:00–16:30 y 20:00–23:30</div>
-    <div class="schedule-item"><b>Lunes</b>&nbsp;cerrado</div>
+    <div class="schedule-item"><b>Mar · Mié · Jue</b> 13:00–16:30 y 20:00–23:00</div>
+    <div class="schedule-item"><b>Vie · Sáb · Dom</b> 13:00–16:30 y 20:00–23:30</div>
+    <div class="schedule-item"><b>Lunes</b> cerrado</div>
   </div>
 </div>
 
+<!-- Menú -->
 <section id="menu">
   <div class="container">
     <div class="section-head">
@@ -86,362 +87,29 @@
       <h2>Nuestro menú</h2>
     </div>
 
+    <!-- Pestañas del menú -->
     <div class="menu-tabs">
       <button class="menu-tab is-active" data-tab="picoteo">Picoteo</button>
       <button class="menu-tab" data-tab="bocadillos">Bocadillos</button>
       <button class="menu-tab" data-tab="hamburguesas">Hamburguesas</button>
       <button class="menu-tab" data-tab="platos">Platos</button>
+      <button class="menu-tab" data-tab="tacos">Tacos</button>
       <button class="menu-tab" data-tab="wraps">Wraps</button>
       <button class="menu-tab" data-tab="infantil">Infantil</button>
       <button class="menu-tab" data-tab="extras">Extras</button>
       <button class="menu-tab" data-tab="bebidas">Bebidas</button>
     </div>
 
-    <div class="menu-panel is-active" id="panel-picoteo">
-      <div class="menu-list">
-        <div class="menu-list-row">
-          <b>Ración nuggets (8 uds)</b>
-          <span class="menu-list-price">5,00€</span>
-        </div>
-        <div class="menu-list-row">
-          <b>Chili cheese bites</b>
-          <span class="menu-list-price">6,00€</span>
-        </div>
-        <div class="menu-list-row">
-          <b>Patatas bravas</b>
-          <span class="menu-list-price">3,50€</span>
-        </div>
-        <div class="menu-list-row">
-          <b>Patatas Sarsof</b>
-          <span class="menu-list-price">4,50€</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-panel" id="panel-bocadillos">
-      <div class="menu-note">Crea tu menú por 2€ más: bocadillo a elegir, patatas fritas, refresco o agua y dos salsas.</div>
-      <div class="menu-item-grid">
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/bocadillo_corral.jpg" alt="Corral" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🥪</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Corral</span></div>
-            <p class="menu-item-desc">Pechuga de pollo a la plancha, lechuga, cebolla caramelizada, tomate y salsa alioli.</p>
-          </div>
-          <div class="menu-item-price">6,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/bocadillo_chaplin.png" alt="Chaplin" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🥪</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Chaplin</span></div>
-            <p class="menu-item-desc">Carne burger 100% vacuno, lechuga, tomate, cebolla caramelizada, queso y salsa barbacoa.</p>
-          </div>
-          <div class="menu-item-price">6,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/bocadillo_calamar.jpg" alt="Calamardo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🦑</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Calamardo</span></div>
-            <p class="menu-item-desc">Calamares especiales, alioli y salsa diablo.</p>
-          </div>
-          <div class="menu-item-price">7,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/sarsof_bocadillo.jpg" alt="Sarsof" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🥪</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Sarsof</span></div>
-            <p class="menu-item-desc">Pechuga de pollo marinada, cebolla a la plancha, repollo fresco, lombarda, tomate, queso y salsa samurái.</p>
-          </div>
-          <div class="menu-item-price">6,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/bocadillo_vegetal.jpg" alt="Vegetal" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🥬</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Vegetal</span></div>
-            <p class="menu-item-desc">Lechuga, huevo, atún, tomate, maíz, repollo, lombarda y fiambre de pavo.</p>
-          </div>
-          <div class="menu-item-price">6,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/bocadillo_brooklyn.jpg" alt="Brooklyn" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🥪</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Brooklyn</span></div>
-            <p class="menu-item-desc">Queso, fiambre de pavo, pechuga de pollo a la plancha, patatas fritas y pimiento verde.</p>
-          </div>
-          <div class="menu-item-price">6,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/bocadillo_crispy_chicken.jpg" alt="Crispy Chicken" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🍗</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Crispy Chicken</span></div>
-            <p class="menu-item-desc">Pollo crujiente, maíz, lechuga, repollo, tomate, lombarda, salsa cheddar y cebolla crunchy.</p>
-          </div>
-          <div class="menu-item-price">6,90€</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-panel" id="panel-hamburguesas">
-      <div class="menu-item-grid">
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/hamburguesa_veggie.jpg" alt="Veggie" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🌱</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Veggie</span></div>
-            <p class="menu-item-desc">Hamburguesa 100% vegetal, cebolla, tomate, lechuga y pepinillo.</p>
-          </div>
-          <div class="menu-item-price">9,40€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/hamburguesa_clasica.jpg" alt="Clásica" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🍔</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Clásica</span></div>
-            <p class="menu-item-desc">Carne 100% ternera, queso, huevo frito, cebolla caramelizada, tomate, lechuga, pepinillo y salsa cheddar.</p>
-          </div>
-          <div class="menu-item-price">8,40€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/hamburguesa_mediterranea.jpg" alt="Mediterránea" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🦑</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Mediterránea</span></div>
-            <p class="menu-item-desc">Hamburguesa de calamar, huevo, queso, cebolla, tomate, lechuga, pepinillo y salsa alioli.</p>
-          </div>
-          <div class="menu-item-price">8,40€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/hamburguesa_crunchy_chicken.jpg" alt="Crunchy Chicken" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🍗</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Crunchy Chicken</span></div>
-            <p class="menu-item-desc">Carne de pollo crujiente, queso, huevo, cebolla crunchy, tomate, lechuga, pepinillo y salsa cheddar.</p>
-          </div>
-          <div class="menu-item-price">7,90€</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-panel" id="panel-platos">
-      <div class="menu-item-grid">
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/plato_griego.jpg" alt="Pollo estilo griego" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🍽️</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Pollo estilo griego</span></div>
-            <p class="menu-item-desc">Ensalada, patatas fritas, huevo frito y salsa yogur.</p>
-          </div>
-          <div class="menu-item-price">7,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/plato_pollo_marinado.jpg" alt="Pollo marinado" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🍽️</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Pollo marinado</span></div>
-            <p class="menu-item-desc">Ensalada, queso, huevo frito, patatas fritas y salsa Sarsof.</p>
-          </div>
-          <div class="menu-item-price">7,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/plato_crunchy_chicken.jpg" alt="Crunchy Chicken" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🍗</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Crunchy Chicken</span></div>
-            <p class="menu-item-desc">Ensalada, patatas fritas, huevo frito, queso y salsa cóctel.</p>
-          </div>
-          <div class="menu-item-price">7,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/plato_alitas_pollo.jpg" alt="Alitas de pollo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🍗</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Alitas de pollo</span></div>
-            <p class="menu-item-desc">Marinadas, ensalada, patatas fritas y alioli.</p>
-          </div>
-          <div class="menu-item-price">7,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/plato_carne_burger.jpg" alt="Carne burger" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🍔</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Carne burger</span></div>
-            <p class="menu-item-desc">Ensalada, queso, huevo frito, patatas fritas y salsa barbacoa.</p>
-          </div>
-          <div class="menu-item-price">7,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/plato_pollo_plancha.jpg" alt="Pollo a la plancha" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🍽️</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Pollo a la plancha</span></div>
-            <p class="menu-item-desc">Ensalada, patatas fritas, huevo frito, queso y salsa alioli.</p>
-          </div>
-          <div class="menu-item-price">7,90€</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-panel" id="panel-wraps">
-      <div class="menu-note">Crea tu menú por 2€ más: wrap a elegir, patatas fritas, refresco o agua y dos salsas.</div>
-      <div class="menu-item-grid">
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/wrap_vegetal.jpg" alt="Vegetal" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🌯</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Vegetal</span></div>
-            <p class="menu-item-desc">Lechuga, tomate, lombarda, aceituna, repollo fresco, fiambre de pavo, cebolla, atún, mayonesa y huevo.</p>
-          </div>
-          <div class="menu-item-price">6,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/wrap_carne.jpg" alt="Carne" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🌯</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Carne</span></div>
-            <p class="menu-item-desc">Carne picada, queso, lechuga, repollo fresco, lombarda, cebolla, maíz, aceituna, salsa cheddar y mostaza suave.</p>
-          </div>
-          <div class="menu-item-price">6,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/wrap_crunchy_chicken.jpg" alt="Crunchy Chicken" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🌯</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Crunchy Chicken</span></div>
-            <p class="menu-item-desc">Pechuga de pollo crujiente, queso, lechuga, aceituna, repollo fresco, lombarda, cebolla, salsa cheddar, samurái y maíz.</p>
-          </div>
-          <div class="menu-item-price">6,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/wrap_griego.jpg" alt="Griego" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🌯</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Griego</span></div>
-            <p class="menu-item-desc">Pollo estilo griego, fiambre de pavo, lechuga, lombarda, maíz, aceituna, cebolla, salsa cheddar y salsa de yogur.</p>
-          </div>
-          <div class="menu-item-price">6,90€</div>
-        </div>
-        <div class="menu-item">
-          <div class="menu-item-photo">
-            <img src="imagenes/wrap_sarsof.jpg" alt="Sarsof" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-            <span class="menu-item-photo-fallback">🌯</span>
-          </div>
-          <div class="menu-item-body">
-            <div class="menu-item-header"><span class="menu-item-name">Sarsof</span></div>
-            <p class="menu-item-desc">Pechuga de pollo marinada, lechuga, lombarda, maíz, aceituna, cebolla y salsa Sarsof.</p>
-          </div>
-          <div class="menu-item-price">6,90€</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="menu-panel" id="panel-infantil">
-  <div class="menu-item-grid">
-    <div class="menu-item">
-      <div class="menu-item-photo">
-        <img src="imagenes/infantil_alitas.jpg" alt="Menú infantil alitas" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-        <span class="menu-item-photo-fallback">🍗</span>
-      </div>
-      <div class="menu-item-body">
-        <div class="menu-item-header"><span class="menu-item-name">Alitas de pollo</span></div>
-        <p class="menu-item-desc">Alitas de pollo, patatas fritas, zumo o agua.</p>
-      </div>
-      <div class="menu-item-price">6,00€</div>
-    </div>
-    <div class="menu-item">
-      <div class="menu-item-photo">
-        <img src="imagenes/infantil_hamburguesa.jpg" alt="Menú infantil hamburguesa" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-        <span class="menu-item-photo-fallback">🍔</span>
-      </div>
-      <div class="menu-item-body">
-        <div class="menu-item-header"><span class="menu-item-name">Hamburguesa</span></div>
-        <p class="menu-item-desc">Hamburguesa crunchy chicken o carne, patatas fritas, zumo o agua.</p>
-      </div>
-      <div class="menu-item-price">6,00€</div>
-    </div>
-    <div class="menu-item">
-      <div class="menu-item-photo">
-        <img src="imagenes/infantil_nuggets.jpg" alt="Menú infantil nuggets" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-        <span class="menu-item-photo-fallback">🍗</span>
-      </div>
-      <div class="menu-item-body">
-        <div class="menu-item-header"><span class="menu-item-name">Nuggets</span></div>
-        <p class="menu-item-desc">Nuggets, patatas fritas, zumo o agua.</p>
-      </div>
-      <div class="menu-item-price">6,00€</div>
-    </div>
-  </div>
-</div>
-
-    <div class="menu-panel" id="panel-extras">
-      <div class="menu-list">
-        <div class="menu-list-row"><b>Queso</b><span class="menu-list-price">0,50€</span></div>
-        <div class="menu-list-row"><b>Fiambre de pavo</b><span class="menu-list-price">0,50€</span></div>
-        <div class="menu-list-row"><b>Salsa cheddar</b><span class="menu-list-price">0,50€</span></div>
-        <div class="menu-list-row"><b>Huevo</b><span class="menu-list-price">0,70€</span></div>
-        <div class="menu-list-row"><b>Atún</b><span class="menu-list-price">0,70€</span></div>
-      </div>
-    </div>
-
-    <div class="menu-panel" id="panel-bebidas">
-      <div class="menu-list">
-        <div class="menu-list-row"><b>Agua</b><span class="menu-list-price">1,10€</span></div>
-        <div class="menu-list-row"><b>Aquarius</b><span class="menu-list-price">2,00€</span></div>
-        <div class="menu-list-row"><b>Kas</b><span class="menu-list-price">1,50€</span></div>
-        <div class="menu-list-row"><b>Coca-Cola</b><span class="menu-list-price">1,50€</span></div>
-        <div class="menu-list-row"><b>Tónica</b><span class="menu-list-price">2,00€</span></div>
-        <div class="menu-list-row"><b>Sprite</b><span class="menu-list-price">1,50€</span></div>
-        <div class="menu-list-row"><b>Zumo</b><span class="menu-list-price">1,80€</span></div>
-      </div>
-    </div>
-
+    <!-- Paneles rellenados automáticamente desde js/main.js -->
+    <div class="menu-panel is-active" id="panel-picoteo"></div>
+    <div class="menu-panel" id="panel-bocadillos"></div>
+    <div class="menu-panel" id="panel-hamburguesas"></div>
+    <div class="menu-panel" id="panel-platos"></div>
+    <div class="menu-panel" id="panel-tacos"></div>
+    <div class="menu-panel" id="panel-wraps"></div>
+    <div class="menu-panel" id="panel-infantil"></div>
+    <div class="menu-panel" id="panel-extras"></div>
+    <div class="menu-panel" id="panel-bebidas"></div>
   </div>
 </section>
 
@@ -566,7 +234,6 @@
 </footer>
 
 <!-- JavaScript externo -->
-<script src="js/main.js"></script>
-
+<script src="js/main.js"></script>  
 </body>
 </html>
