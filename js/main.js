@@ -244,7 +244,7 @@ const CARTA_DB = {
         nombre: 'El Mixt Smash',
         desc: 'Taco francés mixto smash con patatas fritas y salsa de queso.',
         precio: 7.50,
-        img: 'imagenes/tacos/mixt_smash.jpg',
+        img: 'imagenes/tacos/mixto.jpeg',
         fallback: '🌮',
         chips: [{ label: 'Menú completo', price: 10.50 }]
       },
@@ -252,7 +252,7 @@ const CARTA_DB = {
         nombre: 'The Cordon Monster',
         desc: 'Taco francés cordon bleu con patatas fritas y salsa de queso.',
         precio: 7.20,
-        img: 'imagenes/tacos/cordon_monster.jpg',
+        img: 'imagenes/tacos/cordonbleu.jpeg',
         fallback: '🌮',
         chips: [{ label: 'Menú completo', price: 10.50 }]
       },
@@ -260,7 +260,7 @@ const CARTA_DB = {
         nombre: 'El Suprem',
         desc: 'Taco francés supremo con patatas fritas y salsa de queso.',
         precio: 7.20,
-        img: 'imagenes/tacos/el_suprem.jpg',
+        img: 'imagenes/tacos/suprem.jpeg',
         fallback: '🌮',
         chips: [{ label: 'Menú completo', price: 10.50 }]
       }
@@ -275,7 +275,7 @@ const CARTA_DB = {
         nombre: 'Vegetal',
         desc: 'Lechuga, tomate, lombarda, aceituna, repollo fresco, fiambre de pavo, cebolla, atún, mayonesa y huevo.',
         precio: 6.90,
-        img: 'imagenes/wrap_vegetal.jpg',
+        img: 'imagenes/wraps/vegetal.jpeg',
         fallback: '🌯',
         chips: [{ label: '+ Patatas', price: 8.90 }, { label: 'Menú completo', price: 10.50 }]
       },
@@ -283,7 +283,7 @@ const CARTA_DB = {
         nombre: 'Carne',
         desc: 'Carne picada, queso, lechuga, repollo fresco, lombarda, cebolla, maíz, aceituna, salsa cheddar y mostaza suave.',
         precio: 7.50,
-        img: 'imagenes/wrap_carne.jpg',
+        img: 'imagenes/wraps/carne.jpeg',
         fallback: '🌯',
         chips: [{ label: '+ Patatas', price: 8.90 }, { label: 'Menú completo', price: 10.50 }]
       },
@@ -291,7 +291,7 @@ const CARTA_DB = {
         nombre: 'Crunchy Chicken',
         desc: 'Pechuga de pollo crujiente, queso, lechuga, aceituna, repollo fresco, lombarda, cebolla, salsa cheddar, samurái y maíz.',
         precio: 7.20,
-        img: 'imagenes/wrap_crunchy_chicken.jpg',
+        img: 'imagenes/wraps/crunchy.jpeg',
         fallback: '🌯',
         chips: [{ label: '+ Patatas', price: 8.90 }, { label: 'Menú completo', price: 10.50 }]
       },
@@ -299,7 +299,7 @@ const CARTA_DB = {
         nombre: 'Griego',
         desc: 'Pollo estilo griego, fiambre de pavo, lechuga, lombarda, maíz, aceituna, cebolla, salsa cheddar y salsa de yogur.',
         precio: 7.20,
-        img: 'imagenes/wrap_griego.jpg',
+        img: 'imagenes/wraps/griego.jpeg',
         fallback: '🌯',
         chips: [{ label: '+ Patatas', price: 8.90 }, { label: 'Menú completo', price: 10.50 }]
       },
@@ -307,7 +307,7 @@ const CARTA_DB = {
         nombre: 'Sarsof',
         desc: 'Pechuga de pollo marinada, lechuga, lombarda, maíz, aceituna, cebolla y salsa Sarsof.',
         precio: 7.20,
-        img: 'imagenes/wrap_sarsof.jpg',
+        img: 'imagenes/wraps/sarsof.jpeg',
         fallback: '🌯',
         chips: [{ label: '+ Patatas', price: 8.90 }, { label: 'Menú completo', price: 10.50 }]
       }
