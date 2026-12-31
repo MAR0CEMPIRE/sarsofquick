@@ -5,7 +5,7 @@ const CARTA_DB = {
     tipo: 'grid',
     items: [
       {
-        nombre: 'Pollo malote',
+        nombre: 'Pollo Malote',
         desc: 'Tiras de pollo crujientes, brutales, acompañadas de nuestra salsa taco.<br>El pecado empieza con el primer bocado.',
         precio: 7.90,
         img: 'imagenes/picoteo/pollo_malote.jpeg',
@@ -19,7 +19,7 @@ const CARTA_DB = {
         fallback: '🍟'
       },
       {
-        nombre: 'Patatas sarsof',
+        nombre: 'Patatas Sarsof',
         desc: 'Cuidado que enganchan.<br>Para los que sabrán que el secreto está en el crujido.',
         precio: 5.00,
         img: 'imagenes/picoteo/patatas_sarsof.png',
@@ -33,21 +33,21 @@ const CARTA_DB = {
         fallback: '🍟'
       },
       {
-        nombre: 'Alitas de pollo marinadas',
+        nombre: 'Alitas de Pollo Marinadas',
         desc: 'Jugosas, acompañadas con patatas fritas crujientes y nuestra exquisita salsa alioli.',
         precio: 7.90,
         img: 'imagenes/picoteo/alitas_pollo.png',
         fallback: '🍟'
       },
       {
-        nombre: 'Racion de patatas',
+        nombre: 'Racion de Patatas',
         desc: 'Deliciosas patatas fritas en su punto exacto, doradas por fuera y tiernas por dentro.',
         precio: 3.00,
         img: 'imagenes/picoteo/patatas.jpeg',
         fallback: '🍟'
       },
       {
-        nombre: 'Calamares especiales',
+        nombre: 'Calamares Especiales',
         desc: 'Tiernos aros de calamar con un rebozado extracrocante, doradoy y acompañados de nuestra suave salsa alioli. ¡Un clásico irresistible para picar!',
         precio: 7.90,
         img: 'imagenes/picoteo/calamares.jpeg',
@@ -97,7 +97,14 @@ const CARTA_DB = {
         fallback: '🥪',
         chips: [{ label: '+ Patatas', price: 8.90 }, { label: 'Menú completo', price: 10.50 }]
       },
-
+      {
+        nombre: 'El Campero Pro',
+        desc: 'La obra maestra de la casa. Tiernos dados de pechuga marinada hechos a la plancha, acompañados de tomate y cebolla caramelizados al fuego, con el toque fresco de las aceitunas verdes en rodajas. Todo fundido bajo un manto de queso y nuestra irresistible salsa cheddar cremosa en pan crujiente recién tostado.',
+        precio: 7.20,
+        img: 'imagenes/bocadillos/campero.jpeg',
+        fallback: '🥪',
+        chips: [{ label: '+ Patatas', price: 8.90 }, { label: 'Menú completo', price: 10.50 }]
+      },
       {
         nombre: 'Chaplin',
         desc: 'Carne burger 100% vacuno, lechuga, tomate, cebolla caramelizada, queso y salsa barbacoa.',
@@ -161,6 +168,14 @@ const CARTA_DB = {
         chips: [{ label: '+ Patatas', price: 10.50 }, { label: 'Menú completo', price: 12.00 }]
       },
       {
+        nombre: 'La Torre Sarsof',
+        desc: 'Hamburguesa 100% vegetal, cebolla, tomate, lechuga y pepinillo.',
+        precio: 9.90,
+        img: 'imagenes/hamburguesas/veggie.jpeg',
+        fallback: '🌱',
+        chips: [{ label: '+ Patatas', price: 10.50 }, { label: 'Menú completo', price: 12.00 }]
+      },
+      {
         nombre: 'Clásica',
         desc: 'Carne 100% ternera, queso, huevo frito, cebolla caramelizada, tomate, lechuga, pepinillo y salsa cheddar.',
         precio: 8.90,
@@ -191,10 +206,24 @@ const CARTA_DB = {
     tipo: 'grid',
     items: [
       {
-        nombre: 'Pollo estilo griego',
+        nombre: 'Pollo Estilo Griego',
         desc: 'Ensalada, patatas fritas, huevo frito y salsa yogur.',
         precio: 10.50,
         img: 'imagenes/platos/griego.jpeg',
+        fallback: '🍽️'
+      },
+      {
+        nombre: 'Brochetas de Pollo',
+        desc: 'Ensalada, patatas fritas, huevo frito y salsa yogur.',
+        precio: 10.50,
+        img: 'imagenes/platos/brochetas.jpeg',
+        fallback: '🍽️'
+      },
+      {
+        nombre: 'Calamares',
+        desc: 'Ensalada, patatas fritas, huevo frito y salsa alioli.',
+        precio: 10.50,
+        img: 'imagenes/platos/calamares.jpeg',
         fallback: '🍽️'
       },
       {
@@ -280,6 +309,14 @@ const CARTA_DB = {
         chips: [{ label: '+ Patatas', price: 8.90 }, { label: 'Menú completo', price: 10.50 }]
       },
       {
+        nombre: 'Calamar',
+        desc: 'Lechuga, tomate, lombarda, aceituna, repollo fresco, fiambre de pavo, cebolla, atún, mayonesa y huevo.',
+        precio: 6.90,
+        img: 'imagenes/wraps/calamar.jpeg',
+        fallback: '🌯',
+        chips: [{ label: '+ Patatas', price: 8.90 }, { label: 'Menú completo', price: 10.50 }]
+      },
+      {
         nombre: 'Carne',
         desc: 'Carne picada, queso, lechuga, repollo fresco, lombarda, cebolla, maíz, aceituna, salsa cheddar y mostaza suave.',
         precio: 7.50,
@@ -292,7 +329,7 @@ const CARTA_DB = {
         desc: 'Pechuga de pollo crujiente, queso, lechuga, aceituna, repollo fresco, lombarda, cebolla, salsa cheddar, samurái y maíz.',
         precio: 7.20,
         img: 'imagenes/wraps/crunchy.jpeg',
-        fallback: '🌯',
+        fallback: 'BURRITO',
         chips: [{ label: '+ Patatas', price: 8.90 }, { label: 'Menú completo', price: 10.50 }]
       },
       {
