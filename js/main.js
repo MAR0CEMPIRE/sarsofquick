@@ -223,7 +223,7 @@ const CARTA_DB = {
         nombre: 'Calamares',
         desc: 'Ensalada, patatas fritas, huevo frito y salsa alioli.',
         precio: 10.50,
-        img: 'imagenes/platos/calamares.jpeg',
+        img: 'imagenes/platos/calamar.jpeg',
         fallback: '🍽️'
       },
       {
